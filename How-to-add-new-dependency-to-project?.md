@@ -1,4 +1,4 @@
-All project dependencies described in [Dependencies](https://github.com/Flipper-Zero/Flipper-Android-App/blob/master/buildSrc/src/main/java/Dependencies.kt)
+### All project dependencies described in [Dependencies](https://github.com/Flipper-Zero/Flipper-Android-App/blob/master/buildSrc/src/main/java/Dependencies.kt) file.
 
 ### 3 steps to add new dependency to project
 1. Add dependency version in `Versions` object
