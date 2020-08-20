@@ -1,6 +1,16 @@
-### All project dependencies described in [Dependencies](https://github.com/Flipper-Zero/Flipper-Android-App/blob/master/buildSrc/src/main/java/Dependencies.kt) file.
+# Add android library/deps in flipper android app
 
-### 3 steps to add new dependency to project
+### Introduction
+
+The Flipper project has an unusual dependency system. Our goal was:
+- To use only the need libraries.
+- One library version for all modules
+- Transparency in making decisions about adding dependencies.
+
+For this purpose, the Gradle extension - [Dependencies](https://github.com/Flipper-Zero/Flipper-Android-App/blob/master/buildSrc/src/main/java/Dependencies.kt) class was created in the project. The code in this class is executed at the Gradle configuration stage.
+[Dependencies](https://github.com/Flipper-Zero/Flipper-Android-App/blob/master/buildSrc/src/main/java/Dependencies.kt) class is a kotlin file with some singleton object - Versions (contains versions), Libs (contains libs O_o) and other.
+
+### The total for adding dependencies:
 1. Add dependency version in `Versions` object
 ```kotlin
 // Dependencies.kt
